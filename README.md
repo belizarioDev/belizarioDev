@@ -26,7 +26,7 @@ Sou um desenvolvedor em transição de carreira, unindo o rigor lógico da Matem
 # Hi, I'm Belizário! 👋
 
 ### Systems Analysis & Development Student & Mathematics Bachelor's Candidate
-I am a developer transitioning into the tech industry, merging the logical rigor of **Mathematics** with a passion for software development. Currently, I am focused on mastering the **Java** ecosystem.
+I'm a developer transitioning into the tech industry, merging the logical rigor of **Mathematics** with a passion for software development. Currently, I am focused on mastering the **Java** ecosystem.
 
 ---
 
